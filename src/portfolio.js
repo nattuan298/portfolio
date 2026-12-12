@@ -20,7 +20,7 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Nguyen Anh Tuan",
+  username: "Tyler Nguyen",
   title: "Backend Engineer in Banking Technology",
   subTitle: emoji(
     "Backend Engineer with 5+ years of experience building and supporting enterprise applications in banking and financial services. I work with Java, Spring Boot, Node.js, microservices, and production support."

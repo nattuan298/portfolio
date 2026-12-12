@@ -1,4 +1,4 @@
-# Nguyen Anh Tuan — Portfolio
+# Tyler Nguyen — Portfolio
 
 A personal portfolio website based on the open-source [DeveloperFolio](https://github.com/saadpasta/developerFolio) React template. The template is distributed under the MIT License; see [LICENSE](LICENSE).
 
