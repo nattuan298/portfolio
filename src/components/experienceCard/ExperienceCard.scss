@@ -79,16 +79,18 @@
 
 .experience-roundedimg {
   position: absolute;
-  object-fit: cover;
+  object-fit: contain;
   left: 0;
   right: 0;
-  top: 7rem;
+  top: 7.25rem;
   margin-left: auto;
   margin-right: auto;
-  width: 8rem;
-  height: 8rem;
+  width: 9rem;
+  height: 6rem;
+  padding: 0.25rem;
   box-shadow: 0 0.5rem 1rem $lightBoxShadowDarker;
-  border-radius: 50%;
+  border-radius: 8px;
+  background: #fff;
 }
 
 .experience-text-role {
@@ -135,8 +137,9 @@
     font-size: 18px;
   }
   .experience-roundedimg {
-    width: 6.5rem;
-    height: 6.5rem;
+    width: 8.5rem;
+    height: 5.5rem;
+    top: 7.5rem;
   }
 }
 

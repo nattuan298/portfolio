@@ -2,9 +2,9 @@
 
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation";
-import educationLogo from "./assets/images/education.svg";
-import nabLogo from "./assets/images/nab-mark.svg";
-import vmoLogo from "./assets/images/vmo-mark.svg";
+import educationLogo from "./assets/images/greenwich-logo.png";
+import nabLogo from "./assets/images/nab-logo.png";
+import vmoLogo from "./assets/images/vmo-logo.png";
 import bankingProjectImage from "./assets/images/developerActivity.svg";
 import gamefiProjectImage from "./assets/images/jsFramework.svg";
 import ecommerceProjectImage from "./assets/images/programmer.svg";
