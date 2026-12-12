@@ -2,6 +2,12 @@
 
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation";
+import educationLogo from "./assets/images/education.svg";
+import nabLogo from "./assets/images/nab-mark.svg";
+import vmoLogo from "./assets/images/vmo-mark.svg";
+import bankingProjectImage from "./assets/images/developerActivity.svg";
+import gamefiProjectImage from "./assets/images/jsFramework.svg";
+import ecommerceProjectImage from "./assets/images/programmer.svg";
 
 const splashScreen = {
   enabled: true,
@@ -61,7 +67,7 @@ const educationInfo = {
   schools: [
     {
       schoolName: "University of Greenwich Vietnam",
-      logo: require("./assets/images/education.svg"),
+      logo: educationLogo,
       subHeader: "Bachelor of Computer Science",
       duration: "",
       desc: "Certifications: AWS Developer Associate and AWS Cloud Practitioner.",
@@ -85,7 +91,7 @@ const workExperiences = {
     {
       role: "Backend Developer",
       company: "NAB Vietnam",
-      companylogo: require("./assets/images/nab-mark.svg"),
+      companylogo: nabLogo,
       date: "Aug 2022 – Present",
       desc: "Build and support microservices for commercial banking, partnering with Australian stakeholders and supporting production services.",
       descBullets: [
@@ -99,7 +105,7 @@ const workExperiences = {
     {
       role: "Backend Developer",
       company: "VMO Group",
-      companylogo: require("./assets/images/vmo-mark.svg"),
+      companylogo: vmoLogo,
       date: "Jan 2021 – Jun 2022",
       desc: "Worked across GameFi and e-commerce products, building backend services and load-testing APIs.",
       descBullets: [
@@ -121,19 +127,19 @@ const bigProjects = {
   subtitle: "Selected work from banking, GameFi, and e-commerce",
   projects: [
     {
-      image: require("./assets/images/developerActivity.svg"),
+      image: bankingProjectImage,
       projectName: "Commercial Banking Document Services",
       projectDesc: "Microservices platform automating the lifecycle of commercial banking documents. Document-generation improvements reduced preparation time by 90% and enabled same-day delivery instead of a 7–15 day cycle.",
       footerLink: []
     },
     {
-      image: require("./assets/images/jsFramework.svg"),
+      image: gamefiProjectImage,
       projectName: "GameFi Marketplace",
       projectDesc: "Gameplay and token and NFT marketplace modules for a free-to-play, play-to-earn metaverse game.",
       footerLink: []
     },
     {
-      image: require("./assets/images/programmer.svg"),
+      image: ecommerceProjectImage,
       projectName: "B2C E-commerce Platform",
       projectDesc: "Backend modules for products, carts, payments, flash sales, and an admin dashboard; APIs were load-tested to approximately 200 TPS.",
       footerLink: []
