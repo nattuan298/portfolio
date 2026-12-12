@@ -1,4 +1,4 @@
-import React, {useContext} from "react";
+import React, {useContext, useState} from "react";
 import "./Contact.scss";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import {illustration, contactInfo} from "../../portfolio";
@@ -9,6 +9,19 @@ import StyleContext from "../../contexts/StyleContext";
 
 export default function Contact() {
   const {isDark} = useContext(StyleContext);
+  const [copyState, setCopyState] = useState("Copy email");
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(contactInfo.email_address);
+      setCopyState("Email copied");
+      window.setTimeout(() => setCopyState("Copy email"), 2200);
+    } catch {
+      setCopyState("Copy unavailable");
+      window.setTimeout(() => setCopyState("Copy email"), 2200);
+    }
+  }
+
   return (
     <Fade bottom duration={1000} distance="20px">
       <div className="main contact-margin-top" id="contact">
@@ -49,6 +62,15 @@ export default function Contact() {
                   >
                     {contactInfo.email_address}
                   </a>
+                  <button
+                    className="copy-email-button"
+                    type="button"
+                    onClick={copyEmail}
+                    aria-live="polite"
+                  >
+                    <i className="far fa-copy" aria-hidden="true"></i>
+                    <span>{copyState}</span>
+                  </button>
                   <br />
                   <br />
                 </>

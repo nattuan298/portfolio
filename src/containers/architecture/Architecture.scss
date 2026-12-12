@@ -1,0 +1,112 @@
+@import "../../_globalColor";
+
+.architecture-section {
+  margin-top: 2rem;
+}
+
+.architecture-heading {
+  color: $textColor;
+  font-size: 46px;
+  font-weight: 400;
+  margin-bottom: 0.6rem;
+}
+
+.architecture-subtitle {
+  font-size: 18px;
+  margin-bottom: 1.75rem;
+}
+
+.architecture-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.architecture-step {
+  background: $lightBackground2;
+  border: 1px solid $lightBorder1;
+  border-radius: 12px;
+  box-shadow: $lightBoxShadowDark 0 10px 30px -15px;
+  min-height: 190px;
+  padding: 1.2rem;
+  position: relative;
+}
+
+.architecture-step:not(:last-child)::after {
+  color: $skillsColor;
+  content: "→";
+  font-size: 1.25rem;
+  font-weight: 700;
+  position: absolute;
+  right: -0.72rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.dark-mode .architecture-step {
+  background: $darkBackground;
+  box-shadow: 0 10px 30px -15px $darkBoxShadow;
+}
+
+.architecture-number {
+  color: $skillsColor;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.architecture-step h3 {
+  color: $textColor;
+  font-size: 1.15rem;
+  margin: 1.2rem 0 0.55rem;
+}
+
+.dark-mode .architecture-step h3 {
+  color: $textColorDark;
+}
+
+.architecture-step p,
+.architecture-tools {
+  color: $subTitle;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.architecture-step p {
+  margin: 0 0 0.65rem;
+}
+
+.architecture-tools {
+  font-size: 0.8rem;
+}
+
+@media (max-width: 1000px) {
+  .architecture-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .architecture-step::after {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .architecture-heading {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .architecture-subtitle {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .architecture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .architecture-step {
+    min-height: 0;
+  }
+}

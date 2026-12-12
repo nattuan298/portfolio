@@ -36,10 +36,16 @@
 
 .button-greeting-div {
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 40px;
 }
 .download-link-button {
   text-decoration: none;
+}
+
+.button-greeting-div .main-button {
+  margin: 20px 0 0;
 }
 
 .greeting-text {
@@ -101,7 +107,13 @@
 }
 @media (max-width: 768px) {
   .button-greeting-div {
-    justify-content: space-around;
+    justify-content: center;
+    margin-top: 24px;
+  }
+
+  .button-greeting-div .main-button {
+    font-size: 0.82rem;
+    padding: 11px 13px;
   }
   .greeting-text {
     font-size: 30px;

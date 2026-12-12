@@ -65,6 +65,17 @@ export default function StartupProject() {
                     >
                       {project.projectDesc}
                     </p>
+                    {project.projectRole && (
+                      <p
+                        className={
+                          isDark
+                            ? "dark-mode project-role"
+                            : "subTitle project-role"
+                        }
+                      >
+                        {project.projectRole}
+                      </p>
+                    )}
                     {project.footerLink ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {
