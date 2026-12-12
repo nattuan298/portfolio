@@ -25,7 +25,7 @@ const greeting = {
   subTitle: emoji(
     "Backend Engineer with 5+ years of experience building and supporting enterprise applications in banking and financial services. I work with Java, Spring Boot, Node.js, microservices, and production support."
   ),
-  resumeLink: "",
+  resumeLink: "/Resume.pdf",
   displayGreeting: true
 };
 
@@ -129,19 +129,22 @@ const bigProjects = {
     {
       image: bankingProjectImage,
       projectName: "Commercial Banking Document Services",
-      projectDesc: "Microservices platform automating the lifecycle of commercial banking documents. Document-generation improvements reduced preparation time by 90% and enabled same-day delivery instead of a 7–15 day cycle.",
+      projectRole: "Backend Developer · Microservices · Kafka · PostgreSQL · AWS",
+      projectDesc: "Built and supported microservices automating commercial banking document workflows. Improved document generation, reducing preparation time by 90% and shortening delivery from 7–15 days to the same day.",
       footerLink: []
     },
     {
       image: gamefiProjectImage,
       projectName: "GameFi Marketplace",
-      projectDesc: "Gameplay and token and NFT marketplace modules for a free-to-play, play-to-earn metaverse game.",
+      projectRole: "Backend Developer · Node.js · Socket.IO · MongoDB · Web3 · Redis",
+      projectDesc: "Developed gameplay and buy/sell token and NFT marketplace modules for a free-to-play, play-to-earn metaverse game.",
       footerLink: []
     },
     {
       image: ecommerceProjectImage,
       projectName: "B2C E-commerce Platform",
-      projectDesc: "Backend modules for products, carts, payments, flash sales, and an admin dashboard; APIs were load-tested to approximately 200 TPS.",
+      projectRole: "Backend Developer · Node.js · MongoDB · Redis · AWS",
+      projectDesc: "Built product, cart, payment, flash sale, and admin modules. Load-tested APIs to approximately 200 transactions per second.",
       footerLink: []
     }
   ],

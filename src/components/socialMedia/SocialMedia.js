@@ -12,6 +12,8 @@ export default function socialMedia() {
         <a
           href={socialMediaLinks.github}
           className="icon-button github"
+          aria-label="GitHub profile"
+          title="GitHub"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -24,6 +26,8 @@ export default function socialMedia() {
         <a
           href={socialMediaLinks.linkedin}
           className="icon-button linkedin"
+          aria-label="LinkedIn profile"
+          title="LinkedIn"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -36,6 +40,8 @@ export default function socialMedia() {
         <a
           href={`mailto:${socialMediaLinks.gmail}`}
           className="icon-button google"
+          aria-label="Send email"
+          title="Email"
           target="_blank"
           rel="noopener noreferrer"
         >

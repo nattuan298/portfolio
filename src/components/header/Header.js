@@ -51,6 +51,9 @@ function Header() {
               <a href="#experience">Work Experiences</a>
             </li>
           )}
+          <li>
+            <a href="#architecture">Backend Delivery</a>
+          </li>
           {viewOpenSource && (
             <li>
               <a href="#opensource">Open Source</a>
